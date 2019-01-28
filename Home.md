@@ -20,3 +20,7 @@ f = MyString.new('/home/djberge')
 puts f.basename # 'djberge'
 puts f.dirname  # '/home'
 ```
+
+## License
+
+Apache 2.0
