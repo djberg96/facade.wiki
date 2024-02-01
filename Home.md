@@ -8,7 +8,7 @@
    
 ## Usage
 
-```
+```ruby
 require 'facade'
 
 class MyString < String
