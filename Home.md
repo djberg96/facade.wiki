@@ -23,4 +23,8 @@ puts f.dirname  # '/home'
 
 ## License
 
-Apache 2.0
+Apache-2.0
+
+## More Info
+
+https://en.wikipedia.org/wiki/Facade_pattern
